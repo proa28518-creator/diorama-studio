@@ -9,9 +9,10 @@
   Knobs: skill `references/PBR_LOOK.md` ("Own style: diorama") + `bible/modes/pbr.md`.
 - **This repo is PUBLIC** (member's standing rule: every repo we create is public).
   Therefore: never commit the member's voice recordings or private files here.
-- Production renders run on the 20-machine GitHub Actions fleet, never one local
-  run. Prove 1 unit → 1 shard → 3 shards → full 20; count and verify every output
-  before stitching or shipping.
+- **ALL renders run on the 20-machine GitHub Actions fleet — no exceptions**
+  (member's explicit rule 2026-11-30): final renders, test stills, samples and
+  proof frames alike. Never render locally. Prove 1 unit → 1 shard → 3 shards →
+  full 20; count and verify every output before stitching or shipping.
 - Gates pass only with evidence. No film ships without a fresh critic's explicit
   YES. No captions/labels/title cards burned into the film; captions are a separate
   green-screen clip at delivery.

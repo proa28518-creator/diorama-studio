@@ -21,6 +21,16 @@ Frame 0 rule: one expressive face, big and centred — S01 opens on Laennec's fa
 | S12 | 53.9–58.7 | DEATHBED — «خلى ابن أخوه يسمع صدره بأنبوبته، فسمع السل» | NIGHT interior (night targets: deep blue-violet room, ≥2 warm lantern pools): older Laennec in bed, weak; his nephew leans in with THE wooden tube to his chest, then freezes — face falls. | Slow creeping push-in on the nephew's face | Nephew places the tube, his hand trembles, Laennec's breathing is shallow |
 | S13 | 59.6–64.7 | CALLBACK TWIST — «مات لينيك سنة 1826 بالمرض اللي أنبوبته علمت الدنيا تسمعه» | Nephew lowers the tube; glide past him to the bedside table: the wooden tube resting in dawn light from the window; final framing holds on the tube (creeping push, never a static hold). In-world date on a desk calendar «1826». | Slow glide from nephew to the tube, creeping push to end | Nephew sets the tube down, curtain moves in the dawn breeze |
 
+
+## Diorama adaptation (member's style order 2026-11-30 — overrides the Camera column where they conflict)
+The member chose DIORAMA as the permanent house style and ordered a new repo (diorama-studio). The storyboard's story, shots and timings are unchanged (approved); the camera/look language adapts to the diorama template rules (templates/diorama/README + PBR knobs):
+- Characters are PAPER CUTOUTS (white paper margin + warm-grey cut edge, own cast shadow) standing in a warm, saturated TOY-MODEL miniature. No world ink anywhere.
+- Cameras look DOWN into the model: wides and two-shots high (2.7–3.1 m, ~20° down); face close-ups at ~1.6 m. The S06 top-down macro fits this natively. Low-angle glides in the Camera column become high, leaning-over-the-model moves at the same timings.
+- NO hard cuts inside a place; between places use the template's short cross-dissolve (8 f). The S07 return to the ward is a place change, so its dissolve is allowed.
+- Strong macro depth of field (cInf 15–17) on close framings; warm late sun as the base light (S05 golden is the template's home light; S12 night = warm lantern pools inside the miniature bedroom, sun low/side so cutout shadows read).
+- Sets are physical-feeling miniatures: moulded stone/wood, bevelled edges; a TRAMPLED dirt spot under every character standing on ground.
+- Frame 0 rule stands: S01 opens on Laennec's cutout face big and centred, camera at 1.6 m for that first framing, then rises to model height.
+
 ## Gate checks (self-audit before presenting)
 - Frame 0 = one expressive face, big & centred: YES (S01 F0, Laennec).
 - Every shot has in-frame locomotion/interaction (movement lock): YES, right column per shot.
