@@ -1,0 +1,38 @@
+# Diagnostic 2: minimal scene + EffectComposer (Court's post wrapper) on the fleet.
+name: Diag3 still
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install Chrome Headless Shell 157.0.8080.0
+        run: |
+          curl -fsSL -o /tmp/chs.zip https://storage.googleapis.com/chrome-for-testing-public/157.0.8080.0/linux64/chrome-headless-shell-linux64.zip
+          unzip -q /tmp/chs.zip -d /tmp/cft
+          chmod +x /tmp/cft/chrome-headless-shell-linux64/chrome-headless-shell
+      - name: Install Chrome runtime libraries (if missing)
+        run: |
+          /tmp/cft/chrome-headless-shell-linux64/chrome-headless-shell --dump-dom about:blank >/dev/null 2>&1 || (
+            sudo apt-get update && sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 )
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+      - name: Render diag3 frame 10 (fleet)
+        env:
+          CHROME_PATH: /tmp/cft/chrome-headless-shell-linux64/chrome-headless-shell
+          REMOTION_GL: swangle
+        run: node scripts/diag3-stills.mjs proof/diag3 0.5 10
+      - name: Commit diag3 still back
+        run: |
+          git config user.name "diorama-fleet"
+          git config user.email "fleet@diorama-studio.local"
+          git add proof/
+          git commit -m "Fleet diag3 still: scene + EffectComposer frame 10" || echo "nothing to commit"
+          git push
